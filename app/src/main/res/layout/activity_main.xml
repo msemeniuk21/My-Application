@@ -1,25 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
+<LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="24dp"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:background="#FFFFFF">
 
     <TextView
         android:id="@+id/tvTitle"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Rejestruj konto"
         android:textSize="26sp"
         android:textStyle="bold"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="40dp" />
+        android:textColor="#FFFFFF"
+        android:background="#008080"
+        android:gravity="center"
+        android:padding="16dp" />
 
     <TextView
         android:id="@+id/tvEmail"
@@ -27,20 +25,16 @@
         android:layout_height="wrap_content"
         android:text="Podaj e-mail:"
         android:textSize="18sp"
-        app:layout_constraintTop_toBottomOf="@id/tvTitle"
-        app:layout_constraintStart_toStartOf="parent"
+        android:textColor="#000000"
         android:layout_marginTop="35dp" />
 
     <EditText
         android:id="@+id/etEmail"
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="email"
         android:inputType="textEmailAddress"
-        android:autofillHints="emailAddress"
-        app:layout_constraintTop_toBottomOf="@id/tvEmail"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:autofillHints="emailAddress" />
 
     <TextView
         android:id="@+id/tvPassword"
@@ -48,19 +42,16 @@
         android:layout_height="wrap_content"
         android:text="Podaj hasło:"
         android:textSize="18sp"
-        app:layout_constraintTop_toBottomOf="@id/etEmail"
-        app:layout_constraintStart_toStartOf="parent"
+        android:textColor="#000000"
         android:layout_marginTop="20dp" />
 
     <EditText
         android:id="@+id/etPassword"
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="hasło"
         android:inputType="textPassword"
-        app:layout_constraintTop_toBottomOf="@id/tvPassword"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:autofillHints="newPassword" />
 
     <TextView
         android:id="@+id/tvRepeatPassword"
@@ -68,40 +59,33 @@
         android:layout_height="wrap_content"
         android:text="Powtórz hasło:"
         android:textSize="18sp"
-        app:layout_constraintTop_toBottomOf="@id/etPassword"
-        app:layout_constraintStart_toStartOf="parent"
+        android:textColor="#000000"
         android:layout_marginTop="20dp" />
 
     <EditText
         android:id="@+id/etRepeatPassword"
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="powtórz hasło"
         android:inputType="textPassword"
-        app:layout_constraintTop_toBottomOf="@id/tvRepeatPassword"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:autofillHints="newPassword" />
 
     <Button
         android:id="@+id/btnSubmit"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="ZATWIERDŹ"
-        android:layout_marginTop="30dp"
-        app:layout_constraintTop_toBottomOf="@id/etRepeatPassword"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp" />
 
     <TextView
         android:id="@+id/tvMessage"
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text=""
+        android:text="Autor: msemeniuk21"
         android:textSize="18sp"
+        android:textColor="#000000"
         android:gravity="center"
-        android:layout_marginTop="20dp"
-        app:layout_constraintTop_toBottomOf="@id/btnSubmit"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:layout_marginTop="20dp" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
